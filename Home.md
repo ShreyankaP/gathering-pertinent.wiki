@@ -36,23 +36,34 @@ They move in steps based on pulses sent to the stator windings, thus they do not
 ![](https://cdn.sparkfun.com//assets/parts/5/3/9/7/10846-04.jpg)
 fig(7)
 
-|  Sl. No. |     Components/Parts used     |   Mechanisms/Working principal identified   |              Links            |         
-|----------|-------------------------------|---------------------------------------------|-------------------------------|
-|    1.    |       Arduino(Electronic)     | The Arduino Uno board is a microcontroller      
-                                            based on the ATmega328. It has 14 digital                                                                                             
-                                            input/output pins in which 6 can be used as                                               
-                                            PWM outputs, a 16 MHz ceramic resonator, an                                                
-                                             ICSP header, a USB connection, 6 analog                                                
-                                            inputs, a power jack, and a reset button.    |                               
-|    2.    |  Motors, Chassis(Mechanical)  | Motor: Working principle of a DC motor. A   |https://en.wikipedia.org/      
-                                                                                          wiki/Vehicle_frame            | 
-                                            motor is an electrical machine which converts 
-                                             electrical energy into mechanical energy 
-                                             Chassis: The outer structural framework of 
-                                              a piece of audio, radio, or computer 
-                                              equipment.   
-|          |                               | 
-|          |                               |  
-|          |                               |      
-|          |                               |    
-|          |                               |   
+|   Sl. No.|     Components/Parts used     |    Mechanisms/Working principal identified |              links             |      
+|----------|-------------------------------|--------------------------------------------|--------------------------------|
+|    1.    |        Arduino(Electronic)    | The Arduino Uno board is a micro-
+                                             controller based on the ATmega328. It has 
+                                             14 digital input/output pins in which 6 can  
+                                             be used as PWM outputs, a 16 MHz 
+                                             ceramic resonator, an  ICSP header, a USB 
+                                             connection, 6 analog inputs, a  power
+                                             jack, and a reset button.                  | <http://learnmech.com/automatic-                                                                                                                                      
+                                                                                          shoe-cleaning-machine/>        | 
+|----------|-------------------------------|--------------------------------------------|--------------------------------|  
+|          |  Motors, Chassis(Mechanical)  | Motor: Working principle of a DC motor. A         
+                                             motor is an electrical machine which                                                         
+                                             converts electrical energy into mechanical 
+                                             energy.
+                                             Chassis: The outer structural framework of  
+                                             a piece of audio, radio, or computer
+                                             equipment.                                 |   
+|    2.    |     IR-sensor(ELectronic)     | An infrared sensor is an electronic device, 
+                                             that emits in order to sense some aspects 
+                                             of the surroundings                        |
+|          |     Servomotor(Mechanical)    | A servo motor is an electrical device 
+                                             which can push or rotate an object with 
+                                             great precision.                           |
+|    3.    |   Circuit Board(Electronic)   | The working principle of the circuit board 
+                                             is: the base plate insulating material is 
+                                             separated from the conductive copper foil 
+                                             surface layer.                             |
+|          |         Stepper motor         | Stepper motor is controlled by PWM (Pulse 
+                                             with Modulation) which is provided by 
+                                             the control wires.	                        |
